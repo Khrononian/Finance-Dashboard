@@ -2,7 +2,7 @@
 
 const Nav = () => {
   return (
-    <section>
+    <nav>
       <div>
           <ul>
             <li></li>
@@ -13,7 +13,7 @@ const Nav = () => {
             <li><button>Profile</button></li>
           </ul>
       </div>  
-    </section>
+    </nav>
   )
 }
 
